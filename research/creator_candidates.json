@@ -604,6 +604,171 @@
     "auto_promote": false
   },
   {
+    "id": "men_s_fashion",
+    "name": "Men's Fashion",
+    "status": "candidate",
+    "first_seen_utc": "2026-11-15T19:01:49.868082+00:00",
+    "last_seen_utc": "2026-11-29T20:47:04.293870+00:00",
+    "evidence_count": 7,
+    "evidence": [
+      {
+        "query": "menswear creator outfit proportions YouTube",
+        "title": "Men's Fashion | ZARA United States",
+        "url": "https://www.zara.com/us/en/man-l534.html",
+        "snippet": "The latest clothes, shoes, and accessories for men every week at ZARA online. Enter now and discover all the outfits in the new collection."
+      },
+      {
+        "query": "menswear capsule wardrobe creator Instagram",
+        "title": "Men's Fashion | ZARA United States",
+        "url": "https://www.zara.com/us/en/man-l534.html",
+        "snippet": "The latest clothes, shoes, and accessories for men every week at ZARA online. Enter now and discover all the outfits in the new collection."
+      },
+      {
+        "query": "menswear capsule wardrobe creator Instagram",
+        "title": "Men's Fashion | ZARA United States",
+        "url": "https://www.zara.com/us/en/man-l534.html",
+        "snippet": "The latest clothes, shoes, and accessories for men every week at ZARA online. Enter now and discover all the outfits in the new collection."
+      },
+      {
+        "query": "menswear creator outfit proportions YouTube",
+        "title": "Men's Fashion | ZARA United States",
+        "url": "https://www.zara.com/us/en/man-l534.html",
+        "snippet": "The latest clothes, shoes, and accessories for men every week at ZARA online. Enter now and discover all the outfits in the new collection."
+      },
+      {
+        "query": "menswear capsule wardrobe creator Instagram",
+        "title": "Men's Fashion | ZARA United States",
+        "url": "https://www.zara.com/us/en/man-l534.html",
+        "snippet": "The latest clothes, shoes, and accessories for men every week at ZARA online. Enter now and discover all the outfits in the new collection."
+      },
+      {
+        "query": "menswear creator outfit proportions YouTube",
+        "title": "Men's Fashion | ZARA United States",
+        "url": "https://www.zara.com/us/en/man-l534.html",
+        "snippet": "The latest clothes, shoes, and accessories for men every week at ZARA online. Enter now and discover all the outfits in the new collection."
+      },
+      {
+        "query": "menswear capsule wardrobe creator Instagram",
+        "title": "Men's Fashion | ZARA United States",
+        "url": "https://www.zara.com/us/en/man-l534.html",
+        "snippet": "The latest clothes, shoes, and accessories for men every week at ZARA online. Enter now and discover all the outfits in the new collection."
+      }
+    ],
+    "consistency_score": 0.63,
+    "personal_relevance_score": 0.53,
+    "auto_promote": false
+  },
+  {
+    "id": "men_s_wearhouse",
+    "name": "Men's Wearhouse",
+    "status": "candidate",
+    "first_seen_utc": "2026-11-15T19:01:49.868105+00:00",
+    "last_seen_utc": "2026-11-29T20:47:04.293856+00:00",
+    "evidence_count": 7,
+    "evidence": [
+      {
+        "query": "menswear creator outfit proportions YouTube",
+        "title": "Men's Wearhouse: Shop Men's Clothing, Suits & Tux Rentals",
+        "url": "https://www.menswearhouse.com/",
+        "snippet": "Shop the latest men's clothing — suits, shirts and more featuring top designers, modern fits, and trending styles. Enjoy great prices and free shipping!"
+      },
+      {
+        "query": "menswear capsule wardrobe creator Instagram",
+        "title": "Men's Wearhouse: Shop Men's Clothing, Suits & Tux Rentals",
+        "url": "https://www.menswearhouse.com/",
+        "snippet": "Shop the latest men's clothing — suits, shirts and more featuring top designers, modern fits, and trending styles. Enjoy great prices and free shipping!"
+      },
+      {
+        "query": "menswear capsule wardrobe creator Instagram",
+        "title": "Men's Wearhouse: Shop Men's Clothing, Suits & Tux Rentals",
+        "url": "https://www.menswearhouse.com/",
+        "snippet": "Shop the latest men's clothing — suits, shirts and more featuring top designers, modern fits, and trending styles. Enjoy great prices and free shipping!"
+      },
+      {
+        "query": "menswear creator outfit proportions YouTube",
+        "title": "Men's Wearhouse: Shop Men's Clothing, Suits & Tux Rentals",
+        "url": "https://www.menswearhouse.com/",
+        "snippet": "Shop the latest men's clothing — suits, shirts and more featuring top designers, modern fits, and trending styles. Enjoy great prices and free shipping!"
+      },
+      {
+        "query": "menswear capsule wardrobe creator Instagram",
+        "title": "Men's Wearhouse: Shop Men's Clothing, Suits & Tux Rentals",
+        "url": "https://www.menswearhouse.com/",
+        "snippet": "Shop the latest men's clothing — suits, shirts and more featuring top designers, modern fits, and trending styles. Enjoy great prices and free shipping!"
+      },
+      {
+        "query": "menswear creator outfit proportions YouTube",
+        "title": "Men's Wearhouse: Shop Men's Clothing, Suits & Tux Rentals",
+        "url": "https://www.menswearhouse.com/",
+        "snippet": "Shop the latest men's clothing — suits, shirts and more featuring top designers, modern fits, and trending styles. Enjoy great prices and free shipping!"
+      },
+      {
+        "query": "menswear capsule wardrobe creator Instagram",
+        "title": "Men's Wearhouse: Shop Men's Clothing, Suits & Tux Rentals",
+        "url": "https://www.menswearhouse.com/",
+        "snippet": "Shop the latest men's clothing — suits, shirts and more featuring top designers, modern fits, and trending styles. Enjoy great prices and free shipping!"
+      }
+    ],
+    "consistency_score": 0.63,
+    "personal_relevance_score": 0.53,
+    "auto_promote": false
+  },
+  {
+    "id": "men_s_clothing_apparel",
+    "name": "Men's Clothing & Apparel",
+    "status": "candidate",
+    "first_seen_utc": "2026-11-15T19:01:49.868116+00:00",
+    "last_seen_utc": "2026-11-29T20:47:04.293843+00:00",
+    "evidence_count": 7,
+    "evidence": [
+      {
+        "query": "menswear creator outfit proportions YouTube",
+        "title": "Men's Clothing & Apparel | Macy's",
+        "url": "https://www.macys.com/shop/mens/clothing?id=197651",
+        "snippet": "Macy's offers a wide selection of Men's clothes for every style and budget. Shop now and find everything you need to complete your wardrobe for every season."
+      },
+      {
+        "query": "menswear capsule wardrobe creator Instagram",
+        "title": "Men's Clothing & Apparel | Macy's",
+        "url": "https://www.macys.com/shop/mens/clothing?id=197651",
+        "snippet": "Macy's offers a wide selection of Men's clothes for every style and budget. Shop now and find everything you need to complete your wardrobe for every season."
+      },
+      {
+        "query": "menswear capsule wardrobe creator Instagram",
+        "title": "Men's Clothing & Apparel | Macy's",
+        "url": "https://www.macys.com/shop/mens/clothing?id=197651",
+        "snippet": "Macy's offers a wide selection of Men's clothes for every style and budget. Shop now and find everything you need to complete your wardrobe for every season."
+      },
+      {
+        "query": "menswear creator outfit proportions YouTube",
+        "title": "Men's Clothing & Apparel | Macy's",
+        "url": "https://www.macys.com/shop/mens/clothing?id=197651",
+        "snippet": "Macy's offers a wide selection of Men's clothes for every style and budget. Shop now and find everything you need to complete your wardrobe for every season."
+      },
+      {
+        "query": "menswear capsule wardrobe creator Instagram",
+        "title": "Men's Clothing & Apparel | Macy's",
+        "url": "https://www.macys.com/shop/mens/clothing?id=197651",
+        "snippet": "Macy's offers a wide selection of Men's clothes for every style and budget. Shop now and find everything you need to complete your wardrobe for every season."
+      },
+      {
+        "query": "menswear creator outfit proportions YouTube",
+        "title": "Men's Clothing & Apparel | Macy's",
+        "url": "https://www.macys.com/shop/mens/clothing?id=197651",
+        "snippet": "Macy's offers a wide selection of Men's clothes for every style and budget. Shop now and find everything you need to complete your wardrobe for every season."
+      },
+      {
+        "query": "menswear capsule wardrobe creator Instagram",
+        "title": "Men's Clothing & Apparel | Macy's",
+        "url": "https://www.macys.com/shop/mens/clothing?id=197651",
+        "snippet": "Macy's offers a wide selection of Men's clothes for every style and budget. Shop now and find everything you need to complete your wardrobe for every season."
+      }
+    ],
+    "consistency_score": 0.63,
+    "personal_relevance_score": 0.53,
+    "auto_promote": false
+  },
+  {
     "id": "youtube_video_ideas_for_mens_fashion",
     "name": "YouTube Video Ideas for Mens Fashion",
     "status": "candidate",
@@ -637,99 +802,6 @@
       }
     ],
     "consistency_score": 0.51,
-    "personal_relevance_score": 0.53,
-    "auto_promote": false
-  },
-  {
-    "id": "men_s_fashion",
-    "name": "Men's Fashion",
-    "status": "candidate",
-    "first_seen_utc": "2026-11-15T19:01:49.868082+00:00",
-    "last_seen_utc": "2026-11-15T19:01:56.310896+00:00",
-    "evidence_count": 3,
-    "evidence": [
-      {
-        "query": "menswear creator outfit proportions YouTube",
-        "title": "Men's Fashion | ZARA United States",
-        "url": "https://www.zara.com/us/en/man-l534.html",
-        "snippet": "The latest clothes, shoes, and accessories for men every week at ZARA online. Enter now and discover all the outfits in the new collection."
-      },
-      {
-        "query": "menswear capsule wardrobe creator Instagram",
-        "title": "Men's Fashion | ZARA United States",
-        "url": "https://www.zara.com/us/en/man-l534.html",
-        "snippet": "The latest clothes, shoes, and accessories for men every week at ZARA online. Enter now and discover all the outfits in the new collection."
-      },
-      {
-        "query": "menswear capsule wardrobe creator Instagram",
-        "title": "Men's Fashion | ZARA United States",
-        "url": "https://www.zara.com/us/en/man-l534.html",
-        "snippet": "The latest clothes, shoes, and accessories for men every week at ZARA online. Enter now and discover all the outfits in the new collection."
-      }
-    ],
-    "consistency_score": 0.47,
-    "personal_relevance_score": 0.53,
-    "auto_promote": false
-  },
-  {
-    "id": "men_s_wearhouse",
-    "name": "Men's Wearhouse",
-    "status": "candidate",
-    "first_seen_utc": "2026-11-15T19:01:49.868105+00:00",
-    "last_seen_utc": "2026-11-15T19:01:56.310887+00:00",
-    "evidence_count": 3,
-    "evidence": [
-      {
-        "query": "menswear creator outfit proportions YouTube",
-        "title": "Men's Wearhouse: Shop Men's Clothing, Suits & Tux Rentals",
-        "url": "https://www.menswearhouse.com/",
-        "snippet": "Shop the latest men's clothing — suits, shirts and more featuring top designers, modern fits, and trending styles. Enjoy great prices and free shipping!"
-      },
-      {
-        "query": "menswear capsule wardrobe creator Instagram",
-        "title": "Men's Wearhouse: Shop Men's Clothing, Suits & Tux Rentals",
-        "url": "https://www.menswearhouse.com/",
-        "snippet": "Shop the latest men's clothing — suits, shirts and more featuring top designers, modern fits, and trending styles. Enjoy great prices and free shipping!"
-      },
-      {
-        "query": "menswear capsule wardrobe creator Instagram",
-        "title": "Men's Wearhouse: Shop Men's Clothing, Suits & Tux Rentals",
-        "url": "https://www.menswearhouse.com/",
-        "snippet": "Shop the latest men's clothing — suits, shirts and more featuring top designers, modern fits, and trending styles. Enjoy great prices and free shipping!"
-      }
-    ],
-    "consistency_score": 0.47,
-    "personal_relevance_score": 0.53,
-    "auto_promote": false
-  },
-  {
-    "id": "men_s_clothing_apparel",
-    "name": "Men's Clothing & Apparel",
-    "status": "candidate",
-    "first_seen_utc": "2026-11-15T19:01:49.868116+00:00",
-    "last_seen_utc": "2026-11-15T19:01:56.310865+00:00",
-    "evidence_count": 3,
-    "evidence": [
-      {
-        "query": "menswear creator outfit proportions YouTube",
-        "title": "Men's Clothing & Apparel | Macy's",
-        "url": "https://www.macys.com/shop/mens/clothing?id=197651",
-        "snippet": "Macy's offers a wide selection of Men's clothes for every style and budget. Shop now and find everything you need to complete your wardrobe for every season."
-      },
-      {
-        "query": "menswear capsule wardrobe creator Instagram",
-        "title": "Men's Clothing & Apparel | Macy's",
-        "url": "https://www.macys.com/shop/mens/clothing?id=197651",
-        "snippet": "Macy's offers a wide selection of Men's clothes for every style and budget. Shop now and find everything you need to complete your wardrobe for every season."
-      },
-      {
-        "query": "menswear capsule wardrobe creator Instagram",
-        "title": "Men's Clothing & Apparel | Macy's",
-        "url": "https://www.macys.com/shop/mens/clothing?id=197651",
-        "snippet": "Macy's offers a wide selection of Men's clothes for every style and budget. Shop now and find everything you need to complete your wardrobe for every season."
-      }
-    ],
-    "consistency_score": 0.47,
     "personal_relevance_score": 0.53,
     "auto_promote": false
   },
@@ -1309,6 +1381,116 @@
     "auto_promote": false
   },
   {
+    "id": "jbrooks_menswear",
+    "name": "JBrooks Menswear",
+    "status": "candidate",
+    "first_seen_utc": "2026-11-15T19:01:49.868026+00:00",
+    "last_seen_utc": "2026-11-29T20:47:04.293814+00:00",
+    "evidence_count": 7,
+    "evidence": [
+      {
+        "query": "menswear creator outfit proportions YouTube",
+        "title": "JBrooks Menswear | Men’s Clothing & Fashion Since 2003",
+        "url": "https://jbrooksmenswear.com/",
+        "snippet": "Owner-operated since 2003, JBrooks Menswear offers jean-friendly menswear, blazers, knitwear, linen sets and exotic alligator footwear for men who value sharp, mature style."
+      },
+      {
+        "query": "menswear capsule wardrobe creator Instagram",
+        "title": "JBrooks Menswear | Men’s Clothing & Fashion Since 2003",
+        "url": "https://jbrooksmenswear.com/",
+        "snippet": "Owner-operated since 2003, JBrooks Menswear offers jean-friendly menswear, blazers, knitwear, linen sets and exotic alligator footwear for men who value sharp, mature style."
+      },
+      {
+        "query": "menswear capsule wardrobe creator Instagram",
+        "title": "JBrooks Menswear | Men’s Clothing & Fashion Since 2003",
+        "url": "https://jbrooksmenswear.com/",
+        "snippet": "Owner-operated since 2003, JBrooks Menswear offers jean-friendly menswear, blazers, knitwear, linen sets and exotic alligator footwear for men who value sharp, mature style."
+      },
+      {
+        "query": "menswear creator outfit proportions YouTube",
+        "title": "JBrooks Menswear | Men’s Clothing & Fashion Since 2003",
+        "url": "https://jbrooksmenswear.com/",
+        "snippet": "Owner-operated since 2003, JBrooks Menswear offers jean-friendly menswear, blazers, knitwear, linen sets and exotic alligator footwear for men who value sharp, mature style."
+      },
+      {
+        "query": "menswear capsule wardrobe creator Instagram",
+        "title": "JBrooks Menswear | Men’s Clothing & Fashion Since 2003",
+        "url": "https://jbrooksmenswear.com/",
+        "snippet": "Owner-operated since 2003, JBrooks Menswear offers jean-friendly menswear, blazers, knitwear, linen sets and exotic alligator footwear for men who value sharp, mature style."
+      },
+      {
+        "query": "menswear creator outfit proportions YouTube",
+        "title": "JBrooks Menswear | Men’s Clothing & Fashion Since 2003",
+        "url": "https://jbrooksmenswear.com/",
+        "snippet": "Owner-operated since 2003, JBrooks Menswear offers jean-friendly menswear, blazers, knitwear, linen sets and exotic alligator footwear for men who value sharp, mature style."
+      },
+      {
+        "query": "menswear capsule wardrobe creator Instagram",
+        "title": "JBrooks Menswear | Men’s Clothing & Fashion Since 2003",
+        "url": "https://jbrooksmenswear.com/",
+        "snippet": "Owner-operated since 2003, JBrooks Menswear offers jean-friendly menswear, blazers, knitwear, linen sets and exotic alligator footwear for men who value sharp, mature style."
+      }
+    ],
+    "consistency_score": 0.63,
+    "personal_relevance_score": 0.45,
+    "auto_promote": false
+  },
+  {
+    "id": "men_s_clothing_accessories",
+    "name": "Men's Clothing & Accessories",
+    "status": "candidate",
+    "first_seen_utc": "2026-11-15T19:01:49.868149+00:00",
+    "last_seen_utc": "2026-11-29T20:47:04.293899+00:00",
+    "evidence_count": 7,
+    "evidence": [
+      {
+        "query": "menswear creator outfit proportions YouTube",
+        "title": "Men's Clothing & Accessories | Shirts & Pants| Brooks Brothers",
+        "url": "https://www.brooksbrothers.com/mens",
+        "snippet": "Shop premium men's clothing at Brooks Brothers. Discover classic suits, dress shirts, ties, shoes and accessories crafted in timeless American style."
+      },
+      {
+        "query": "menswear capsule wardrobe creator Instagram",
+        "title": "Men's Clothing & Accessories | Shirts & Pants| Brooks Brothers",
+        "url": "https://www.brooksbrothers.com/mens",
+        "snippet": "Shop premium men's clothing at Brooks Brothers. Discover classic suits, dress shirts, ties, shoes and accessories crafted in timeless American style."
+      },
+      {
+        "query": "menswear capsule wardrobe creator Instagram",
+        "title": "Men's Clothing & Accessories | Shirts & Pants| Brooks Brothers",
+        "url": "https://www.brooksbrothers.com/mens",
+        "snippet": "Shop premium men's clothing at Brooks Brothers. Discover classic suits, dress shirts, ties, shoes and accessories crafted in timeless American style."
+      },
+      {
+        "query": "menswear creator outfit proportions YouTube",
+        "title": "Men's Clothing & Accessories | Shirts & Pants| Brooks Brothers",
+        "url": "https://www.brooksbrothers.com/mens",
+        "snippet": "Shop premium men's clothing at Brooks Brothers. Discover classic suits, dress shirts, ties, shoes and accessories crafted in timeless American style."
+      },
+      {
+        "query": "menswear capsule wardrobe creator Instagram",
+        "title": "Men's Clothing & Accessories | Shirts & Pants| Brooks Brothers",
+        "url": "https://www.brooksbrothers.com/mens",
+        "snippet": "Shop premium men's clothing at Brooks Brothers. Discover classic suits, dress shirts, ties, shoes and accessories crafted in timeless American style."
+      },
+      {
+        "query": "menswear creator outfit proportions YouTube",
+        "title": "Men's Clothing & Accessories | Shirts & Pants| Brooks Brothers",
+        "url": "https://www.brooksbrothers.com/mens",
+        "snippet": "Shop premium men's clothing at Brooks Brothers. Discover classic suits, dress shirts, ties, shoes and accessories crafted in timeless American style."
+      },
+      {
+        "query": "menswear capsule wardrobe creator Instagram",
+        "title": "Men's Clothing & Accessories | Shirts & Pants| Brooks Brothers",
+        "url": "https://www.brooksbrothers.com/mens",
+        "snippet": "Shop premium men's clothing at Brooks Brothers. Discover classic suits, dress shirts, ties, shoes and accessories crafted in timeless American style."
+      }
+    ],
+    "consistency_score": 0.63,
+    "personal_relevance_score": 0.45,
+    "auto_promote": false
+  },
+  {
     "id": "top_10_best_men_s_style_youtube_channels",
     "name": "Top 10 Best Men's Style YouTube Channels",
     "status": "candidate",
@@ -1339,6 +1521,80 @@
         "title": "Top 10 Best Men’s Style YouTube Channels - 40 Over Fashion",
         "url": "https://40overfashion.com/top-10-best-mens-style-youtube-channels/",
         "snippet": "Apr 25, 2019 · Today, I’d like to share with you a few men’s style YouTube channels, some small and some not to small, that I follow and I think you might find interest in as well."
+      }
+    ],
+    "consistency_score": 0.51,
+    "personal_relevance_score": 0.45,
+    "auto_promote": false
+  },
+  {
+    "id": "men_s_clothing",
+    "name": "Men's Clothing",
+    "status": "candidate",
+    "first_seen_utc": "2026-11-29T20:47:01.240934+00:00",
+    "last_seen_utc": "2026-11-29T20:47:04.293882+00:00",
+    "evidence_count": 4,
+    "evidence": [
+      {
+        "query": "menswear creator outfit proportions YouTube",
+        "title": "Men's Clothing | Men's Fashion | Men's Clothes | H&M US",
+        "url": "https://www2.hm.com/en_us/men.html",
+        "snippet": "Find all men's clothing at H&M. Find the trendiest clothes, shoes, bags and accessories to suit every man's taste. Shop now."
+      },
+      {
+        "query": "menswear capsule wardrobe creator Instagram",
+        "title": "Men's Clothing | Men's Fashion | Men's Clothes | H&M US",
+        "url": "https://www2.hm.com/en_us/men.html",
+        "snippet": "Find all men's clothing at H&M. Find the trendiest clothes, shoes, bags and accessories to suit every man's taste. Shop now."
+      },
+      {
+        "query": "menswear creator outfit proportions YouTube",
+        "title": "Men's Clothing | Men's Fashion | Men's Clothes | H&M US",
+        "url": "https://www2.hm.com/en_us/men.html",
+        "snippet": "Find all men's clothing at H&M. Find the trendiest clothes, shoes, bags and accessories to suit every man's taste. Shop now."
+      },
+      {
+        "query": "menswear capsule wardrobe creator Instagram",
+        "title": "Men's Clothing | Men's Fashion | Men's Clothes | H&M US",
+        "url": "https://www2.hm.com/en_us/men.html",
+        "snippet": "Find all men's clothing at H&M. Find the trendiest clothes, shoes, bags and accessories to suit every man's taste. Shop now."
+      }
+    ],
+    "consistency_score": 0.51,
+    "personal_relevance_score": 0.45,
+    "auto_promote": false
+  },
+  {
+    "id": "men_s_clothing_apparel_fashion",
+    "name": "Men's Clothing, Apparel & Fashion",
+    "status": "candidate",
+    "first_seen_utc": "2026-11-29T20:47:01.240972+00:00",
+    "last_seen_utc": "2026-11-29T20:47:04.293909+00:00",
+    "evidence_count": 4,
+    "evidence": [
+      {
+        "query": "menswear creator outfit proportions YouTube",
+        "title": "Men's Clothing, Apparel & Fashion | J.Crew",
+        "url": "https://www.jcrew.com/mens",
+        "snippet": "Shop the latest men's clothing, shoes, and accessories at J.Crew. Discover quality styles from suits to casual wear for every occasion."
+      },
+      {
+        "query": "menswear capsule wardrobe creator Instagram",
+        "title": "Men's Clothing, Apparel & Fashion | J.Crew",
+        "url": "https://www.jcrew.com/mens",
+        "snippet": "Shop the latest men's clothing, shoes, and accessories at J.Crew. Discover quality styles from suits to casual wear for every occasion."
+      },
+      {
+        "query": "menswear creator outfit proportions YouTube",
+        "title": "Men's Clothing, Apparel & Fashion | J.Crew",
+        "url": "https://www.jcrew.com/mens",
+        "snippet": "Shop the latest men's clothing, shoes, and accessories at J.Crew. Discover quality styles from suits to casual wear for every occasion."
+      },
+      {
+        "query": "menswear capsule wardrobe creator Instagram",
+        "title": "Men's Clothing, Apparel & Fashion | J.Crew",
+        "url": "https://www.jcrew.com/mens",
+        "snippet": "Shop the latest men's clothing, shoes, and accessories at J.Crew. Discover quality styles from suits to casual wear for every occasion."
       }
     ],
     "consistency_score": 0.51,
@@ -1401,37 +1657,6 @@
         "title": "Top 100 Male Fashion Influencers in 2026",
         "url": "https://influencers.feedspot.com/mens_fashion_instagram_influencers/",
         "snippet": "3 days ago · Looking for Male Fashion Influencers on Instagram for outreach campaign or for collaboration to promote your brand or product? Check out our list of Best Male Fashion Creators."
-      }
-    ],
-    "consistency_score": 0.47,
-    "personal_relevance_score": 0.45,
-    "auto_promote": false
-  },
-  {
-    "id": "jbrooks_menswear",
-    "name": "JBrooks Menswear",
-    "status": "candidate",
-    "first_seen_utc": "2026-11-15T19:01:49.868026+00:00",
-    "last_seen_utc": "2026-11-15T19:01:56.310834+00:00",
-    "evidence_count": 3,
-    "evidence": [
-      {
-        "query": "menswear creator outfit proportions YouTube",
-        "title": "JBrooks Menswear | Men’s Clothing & Fashion Since 2003",
-        "url": "https://jbrooksmenswear.com/",
-        "snippet": "Owner-operated since 2003, JBrooks Menswear offers jean-friendly menswear, blazers, knitwear, linen sets and exotic alligator footwear for men who value sharp, mature style."
-      },
-      {
-        "query": "menswear capsule wardrobe creator Instagram",
-        "title": "JBrooks Menswear | Men’s Clothing & Fashion Since 2003",
-        "url": "https://jbrooksmenswear.com/",
-        "snippet": "Owner-operated since 2003, JBrooks Menswear offers jean-friendly menswear, blazers, knitwear, linen sets and exotic alligator footwear for men who value sharp, mature style."
-      },
-      {
-        "query": "menswear capsule wardrobe creator Instagram",
-        "title": "JBrooks Menswear | Men’s Clothing & Fashion Since 2003",
-        "url": "https://jbrooksmenswear.com/",
-        "snippet": "Owner-operated since 2003, JBrooks Menswear offers jean-friendly menswear, blazers, knitwear, linen sets and exotic alligator footwear for men who value sharp, mature style."
       }
     ],
     "consistency_score": 0.47,
@@ -1525,37 +1750,6 @@
         "title": "Men's Clothing Essentials | Polos, Jeans, Suits & more - Express",
         "url": "https://www.express.com/mens-clothing/",
         "snippet": "Find all of your men's clothing essentials at Express. We offer a wide range of men's styles in t-shirts, jeans, suits & more. Stock up on men's clothing at Express now."
-      }
-    ],
-    "consistency_score": 0.47,
-    "personal_relevance_score": 0.45,
-    "auto_promote": false
-  },
-  {
-    "id": "men_s_clothing_accessories",
-    "name": "Men's Clothing & Accessories",
-    "status": "candidate",
-    "first_seen_utc": "2026-11-15T19:01:49.868149+00:00",
-    "last_seen_utc": "2026-11-15T19:01:56.310917+00:00",
-    "evidence_count": 3,
-    "evidence": [
-      {
-        "query": "menswear creator outfit proportions YouTube",
-        "title": "Men's Clothing & Accessories | Shirts & Pants| Brooks Brothers",
-        "url": "https://www.brooksbrothers.com/mens",
-        "snippet": "Shop premium men's clothing at Brooks Brothers. Discover classic suits, dress shirts, ties, shoes and accessories crafted in timeless American style."
-      },
-      {
-        "query": "menswear capsule wardrobe creator Instagram",
-        "title": "Men's Clothing & Accessories | Shirts & Pants| Brooks Brothers",
-        "url": "https://www.brooksbrothers.com/mens",
-        "snippet": "Shop premium men's clothing at Brooks Brothers. Discover classic suits, dress shirts, ties, shoes and accessories crafted in timeless American style."
-      },
-      {
-        "query": "menswear capsule wardrobe creator Instagram",
-        "title": "Men's Clothing & Accessories | Shirts & Pants| Brooks Brothers",
-        "url": "https://www.brooksbrothers.com/mens",
-        "snippet": "Shop premium men's clothing at Brooks Brothers. Discover classic suits, dress shirts, ties, shoes and accessories crafted in timeless American style."
       }
     ],
     "consistency_score": 0.47,
